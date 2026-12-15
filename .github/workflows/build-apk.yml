@@ -18,7 +18,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - name: Build
-        working-directory: CinemanaDownloaderPro
+        working-directory: COPYCinemanaDownloaderPro(copy)
         run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
